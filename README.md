@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Mehwish Sayyed 👋
 
-<!--
-**mehwishsayyed01/mehwishsayyed01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MSc Artificial Intelligence & Machine Learning Student
 
-Here are some ideas to get you started:
+💡 Passionate about Artificial Intelligence, Machine Learning and Research.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔬 Exploring Deep Learning, Computer Vision and Intelligent Systems.
+
+💻 Learning, experimenting and building AI-powered solutions.
+
+### Connect with me
+- LinkedIn: [Mehwish Sayyed](https://www.linkedin.com/in/mehwish-sayyed-536683425/)
+- GitHub: [@mehwishsayyed01](https://github.com/mehwishsayyed01)
+
+✨ *Driven by curiosity. Inspired by innovation.*
